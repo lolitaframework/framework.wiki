@@ -14,4 +14,4 @@ Thanks for developing with WordPress and the Lolita framework.
 
 Next
 ----
-Read the [introduction guide](https://github.com/lolitaframework/documentation/blob/master/introduction.md)
+Read the [introduction guidee](https://github.com/lolitaframework/documentation/blob/master/introduction.md)
